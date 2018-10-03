@@ -2,8 +2,6 @@ A develop plugin is nothing more than a class which implements an abstract class
 
 Every plugin receives a `PluginContext` instance inside the `activate` and `deactivate` overridden methods. The `PluginContext` describes every single and specific domain of **develop**
 
-> the class PluginContext
-
 ```vala
 namespace Alcadica.Develop.Plugins.Entities {
   public class PluginContext {
@@ -17,6 +15,17 @@ namespace Alcadica.Develop.Plugins.Entities {
   }
 }
 ```
+
+A plugin context is composed of
+- [`ApplicationContext`](#applicationcontext)
+- [`BuildSystemContext`](#buildsystemcontext)
+- [`CommandContext`](#commandcontext)
+- [`EditorContext`](#editorcontext)
+- [`TemplateContext`](#templatecontext)
+- [`ProjectContext`](#projectcontext)
+- [`ScmContext`](#scmcontext)
+
+> the class PluginContext
 
 #### `ApplicationContext`
 
